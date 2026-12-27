@@ -1,0 +1,21 @@
+name: xBroadcast
+version: 1.0.0
+main: ru.xbroadcast.xxx.XBroadcast
+api-version: "1.16"
+author: InkVortexOff
+description: Плагин для серверных объявлений
+
+commands:
+  xbc:
+    description: Отправить объявление
+    usage: /xbc <текст>
+    permission: xbroadcast.use
+    permission-message: §cУ вас нет прав на эту команду.
+
+permissions:
+  xbroadcast.use:
+    description: Разрешает отправку объявлений
+    default: op
+  xbroadcast.reload:
+    description: Разрешает перезагрузку конфига
+    default: op
